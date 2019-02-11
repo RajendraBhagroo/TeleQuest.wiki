@@ -1,0 +1,1 @@
+See: http://blog.brew.com.hk/verified-commits-github/
